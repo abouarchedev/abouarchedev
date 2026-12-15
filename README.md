@@ -194,6 +194,9 @@
 />
 
 <br/><br/>
+
+</div>
+
 <!-- ==================== NEON CONTRIBUTION MATRIX ==================== -->
 
 ---
@@ -213,6 +216,7 @@
 <img width="100%" src="https://raw.githubusercontent.com/abouarchedev/abouarchedev/output/github-snake-blue.svg" alt="Neon blue contribution snake"/>
 
 <br/><br/>
+
 
 <img src="https://img.shields.io/badge/CONTRIBUTION_MATRIX-ONLINE-0066FF?style=for-the-badge&logo=github&logoColor=white" alt="Contribution matrix online"/>
 
