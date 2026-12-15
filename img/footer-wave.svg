@@ -1,0 +1,195 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1440"
+     height="340"
+     viewBox="0 0 1440 340">
+
+  <defs>
+
+    <!-- Electric Blue Gradient -->
+
+    <linearGradient id="waveBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0044CC"/>
+      <stop offset="50%" stop-color="#168BFF"/>
+      <stop offset="100%" stop-color="#00BFFF"/>
+    </linearGradient>
+
+    <linearGradient id="waveCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00BFFF"/>
+      <stop offset="50%" stop-color="#0044CC"/>
+      <stop offset="100%" stop-color="#1677FF"/>
+    </linearGradient>
+
+    <linearGradient id="darkWave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#061738"/>
+      <stop offset="50%" stop-color="#092E80"/>
+      <stop offset="100%" stop-color="#061738"/>
+    </linearGradient>
+
+    <!-- Neon Glow -->
+
+    <filter id="neonGlow"
+            x="-50%" y="-50%"
+            width="200%" height="200%">
+
+      <feGaussianBlur stdDeviation="4"
+                      result="blur"/>
+
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+
+    </filter>
+
+  </defs>
+
+  <!-- Digital Particles -->
+
+  <g fill="#168BFF">
+
+    <circle cx="40" cy="94" r="3" opacity=".8"/>
+    <circle cx="150" cy="46" r="3" opacity=".7"/>
+    <circle cx="324" cy="86" r="2" opacity=".9"/>
+    <circle cx="440" cy="27" r="3" opacity=".7"/>
+    <circle cx="630" cy="65" r="2" opacity=".8"/>
+    <circle cx="810" cy="41" r="3" opacity=".9"/>
+    <circle cx="1044" cy="25" r="2" opacity=".7"/>
+    <circle cx="1170" cy="70" r="3" opacity=".8"/>
+    <circle cx="1386" cy="54" r="2" opacity=".9"/>
+
+  </g>
+
+  <!-- Background Wave -->
+
+  <path
+    d="M0 144
+       Q180 9 396 126
+       T810 117
+       T1440 63
+       V340 H0 Z"
+    fill="url(#waveBlue)"
+    opacity=".22">
+
+    <animate
+      attributeName="opacity"
+      values=".22;.35;.22"
+      dur="6s"
+      repeatCount="indefinite"/>
+
+  </path>
+
+  <!-- Middle Wave -->
+
+  <path
+    d="M0 171
+       Q288 0 594 158
+       T1134 162
+       T1440 117
+       V340 H0 Z"
+    fill="url(#waveCyan)"
+    opacity=".6"/>
+
+  <!-- Main Electric Wave -->
+
+  <path
+    d="M0 135
+       C270 315 414 54 720 153
+       S1134 297 1440 117
+       V340 H0 Z"
+    fill="url(#waveBlue)"
+    opacity=".85"/>
+
+  <!-- Neon Wave Outline -->
+
+  <path
+    d="M0 135
+       C270 315 414 54 720 153
+       S1134 297 1440 117"
+    stroke="#27CFFF"
+    stroke-width="3"
+    fill="none"
+    filter="url(#neonGlow)">
+
+    <animate
+      attributeName="stroke-opacity"
+      values=".5;1;.5"
+      dur="4s"
+      repeatCount="indefinite"/>
+
+  </path>
+
+  <!-- Foreground Wave -->
+
+  <path
+    d="M0 252
+       Q360 162 720 252
+       T1440 207
+       V340 H0 Z"
+    fill="url(#darkWave)"/>
+
+  <!-- Decorative Circuit Lines -->
+
+  <g fill="none"
+     stroke="#168BFF"
+     stroke-width="1.5"
+     opacity=".5">
+
+    <path d="M80 285 H250 L280 255 H400"/>
+
+    <path d="M1040 255 H1160 L1190 285 H1360"/>
+
+    <circle cx="80" cy="285" r="4"/>
+
+    <circle cx="1360" cy="285" r="4"/>
+
+  </g>
+
+  <!-- Code Symbol -->
+
+  <text
+    x="720"
+    y="253"
+    fill="#5EC8FF"
+    font-family="monospace"
+    font-size="40"
+    font-weight="bold"
+    text-anchor="middle"
+    filter="url(#neonGlow)">
+
+    &lt;/&gt;
+
+  </text>
+
+  <!-- Developer Branding -->
+
+  <text
+    x="720"
+    y="292"
+    fill="#FFFFFF"
+    font-family="Arial, sans-serif"
+    font-size="23"
+    font-weight="bold"
+    letter-spacing="7"
+    text-anchor="middle">
+
+    ABOUARCHEDEV
+
+  </text>
+
+  <!-- Branding Slogan -->
+
+  <text
+    x="720"
+    y="320"
+    fill="#7EB6FF"
+    font-family="monospace"
+    font-size="14"
+    letter-spacing="4"
+    text-anchor="middle">
+
+    CODE • BUILD • INNOVATE
+
+  </text>
+
+</svg>
