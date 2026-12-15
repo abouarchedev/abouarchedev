@@ -187,16 +187,13 @@
 
 <h3>📈 Development Activity</h3>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abouarchedev&bg_color=050B20&color=90BFFF&line=168BFF&point=00D9FF&area=true&area_color=0044CC&hide_border=false&border_color=18448A&radius=12&custom_title=Development%20Activity" alt="GitHub activity graph"/>
+<img
+  width="100%"
+  src="./profile-summary-card-output/github_dark/0-profile-details.svg"
+  alt="Development Activity"
+/>
 
 <br/><br/>
-
-<img src="https://img.shields.io/badge/Developer_Mode-ACTIVE-007BFF?style=for-the-badge&logo=github&logoColor=white" alt="Developer mode"/>
-
-<img src="https://img.shields.io/badge/Code-Learn%20%26%20Build-0044CC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Code learn build"/>
-
-</div>
-
 <!-- ==================== NEON CONTRIBUTION MATRIX ==================== -->
 
 ---
