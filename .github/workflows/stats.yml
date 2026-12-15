@@ -1,26 +1,40 @@
-name: GitHub Stats Cards
+
+name: Generate Blue Contribution Snake
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "0 */12 * * *"
+
   workflow_dispatch:
+
   push:
     branches:
       - main
+    paths:
+      - ".github/workflows/snake.yml"
 
 permissions:
   contents: write
 
 jobs:
-  build:
+  generate:
     runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
+    timeout-minutes: 10
 
-      - name: Generate Profile Summary Cards
-        uses: vn7n24fzkq/github-profile-summary-cards@release
+    steps:
+      - name: Generate Neon Blue Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: abouarchedev
+          outputs: |
+            dist/github-snake-blue.svg?color_snake=%2300D9FF&color_dots=%23101D36,%230D3266,%230B4FB3,%23168BFF,%2300BFFF
+
+      - name: Publish Snake Animation
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: true
+          keep_files: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          USERNAME: abouarchedev
-          THEME: github_dark
