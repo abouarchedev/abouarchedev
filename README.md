@@ -3,9 +3,9 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:050B20,50:0044CC,100:00BFFF&text=ABOUARCHEDEV&fontColor=FFFFFF&fontSize=45&fontAlignY=55&animation=twinkling&stroke=168BFF&strokeWidth=1" width="100%" alt="Animated developer banner" />
+<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:050B20,50:0044CC,100:00BFFF&text=ABOUARCHEDEV&fontColor=FFFFFF&fontSize=45&fontAlignY=55&animation=twinkling&stroke=168BFF&strokeWidth=1" width="100%" alt="Animated developer banner"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=2500&pause=700&color=168BFF&center=true&vCenter=true&width=800&height=80&lines=HELLO+WORLD!+%F0%9F%91%8B;I'M+ABOUARCHEDEV;JUNIOR+FULL-STACK+DEVELOPER;DRIVEN+BY+CURIOSITY;POWERED+BY+CODE;CODE.+BUILD.+INNOVATE.+%F0%9F%9A%80" alt="Animated typing header" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=2500&pause=700&color=168BFF&center=true&vCenter=true&width=800&height=80&lines=HELLO+WORLD!+%F0%9F%91%8B;I'M+ABOUARCHEDEV;JUNIOR+FULL-STACK+DEVELOPER;DRIVEN+BY+CURIOSITY;POWERED+BY+CODE;CODE.+BUILD.+INNOVATE.+%F0%9F%9A%80" alt="Animated typing header"/>
 
 <br/>
 
@@ -45,33 +45,19 @@
 
 <br/>
 
-<p>
-  💻 Passionate about frontend and backend development.
-</p>
+<p>💻 Passionate about frontend and backend development.</p>
 
-<p>
-  🌱 Constantly learning, building and improving my skills.
-</p>
+<p>🌱 Constantly learning, building and improving my skills.</p>
 
-<p>
-  🛠️ Exploring modern technologies and development tools.
-</p>
+<p>🛠️ Exploring modern technologies and development tools.</p>
 
-<p>
-  🎯 Focused on writing clean and maintainable code.
-</p>
+<p>🎯 Focused on writing clean and maintainable code.</p>
 
-<p>
-  🤝 Open to collaboration and exciting projects.
-</p>
+<p>🤝 Open to collaboration and exciting projects.</p>
 
-<p>
-  💼 Open to internship and professional opportunities.
-</p>
+<p>💼 Open to internship and professional opportunities.</p>
 
-<p>
-  🚀 Turning ideas into meaningful digital experiences.
-</p>
+<p>🚀 Turning ideas into meaningful digital experiences.</p>
 
 <br/>
 
@@ -101,7 +87,7 @@
 
 ---
 
-<h2 align="center">🧰 Languages, Frameworks & Tools</h2>
+<h2 align="center">🧰 Languages, Frameworks &amp; Tools</h2>
 
 <div align="center">
 
@@ -247,7 +233,7 @@
 
 </div>
 
-<!-- ==================== FOOTER ==================== -->
+<!-- ==================== CREATIVE FOOTER ==================== -->
 
 ---
 
@@ -255,8 +241,12 @@
 
 <h3>💡 From ideas to code, from code to innovation.</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2500&pause=700&color=168BFF&center=true&vCenter=true&width=650&height=60&lines=Thanks+for+visiting!;Keep+Learning.+Keep+Building.;Code.+Build.+Innovate.+%F0%9F%9A%80" alt="Animated goodbye"/>
+<p>
+  <i>Crafted with passion. Powered by code.</i>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B20,50:0044CC,100:00BFFF&height=120&section=footer&animation=twinkling" width="100%" alt="Animated footer"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2500&pause=700&color=168BFF&center=true&vCenter=true&width=650&height=60&lines=Thanks+for+visiting!;Keep+Learning.+Keep+Building.;Code.+Build.+Innovate.;The+best+is+yet+to+come.+%F0%9F%9A%80" alt="Animated goodbye"/>
+
+<img src="./img/footer-wave.svg" width="100%" alt="Creative electric blue footer"/>
 
 </div>
