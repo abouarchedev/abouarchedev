@@ -67,7 +67,7 @@
 
 </div>
 
-<!-- ==================== CODING ANIMATION ==================== -->
+<!-- ==================== DEVELOPER MODE ==================== -->
 
 ---
 
@@ -149,49 +149,75 @@
 
 </div>
 
-<!-- ==================== GITHUB STATS ==================== -->
+<!-- ==================== DEVELOPER ANALYTICS ==================== -->
 
 ---
 
-<h2 align="center">📊 GitHub Analytics</h2>
+<h2 align="center">⚡ Developer Analytics</h2>
 
 <div align="center">
 
 <p>
-  <i>Every commit is a step forward.</i>
+  <i>Turning consistency into progress.</i>
 </p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2000&pause=600&color=00BFFF&center=true&vCenter=true&width=650&height=50&lines=Analyzing+GitHub+Performance...;Tracking+Development+Activity...;Every+Commit+Counts." alt="Analytics animation"/>
 
 <br/>
 
-<img width="49%" src="./profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details"/>
+<!-- GitHub Performance -->
 
-<img width="49%" src="./profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Repositories per Language"/>
+<h3>📊 GitHub Performance</h3>
 
-<img width="49%" src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Committed Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abouarchedev&show_icons=true&rank_icon=github&include_all_commits=true&bg_color=050B20&title_color=42A5FF&text_color=D0E1F7&icon_color=00BFFF&border_color=18448A&border_radius=12" alt="GitHub performance"/>
 
-<img width="49%" src="./profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abouarchedev&layout=compact&langs_count=8&bg_color=050B20&title_color=42A5FF&text_color=D0E1F7&border_color=18448A&border_radius=12" alt="Most used languages"/>
 
 <br/><br/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=abouarchedev&theme=github-dark-blue&hide_border=true&background=0D1117&ring=007BFF&fire=00BFFF&currStreakLabel=168BFF&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub Streak"/>
+<!-- GitHub Streak -->
+
+<h3>🔥 Coding Consistency</h3>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=abouarchedev&background=050B20&border=18448A&stroke=18448A&ring=168BFF&fire=00BFFF&currStreakNum=FFFFFF&currStreakLabel=42A5FF&sideNums=FFFFFF&sideLabels=90BFFF&dates=7A9CC5&border_radius=12" alt="GitHub streak"/>
+
+<br/><br/>
+
+<!-- Development Activity Graph -->
+
+<h3>📈 Development Activity</h3>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abouarchedev&bg_color=050B20&color=90BFFF&line=168BFF&point=00D9FF&area=true&area_color=0044CC&hide_border=false&border_color=18448A&radius=12&custom_title=Development%20Activity" alt="GitHub activity graph"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Developer_Mode-ACTIVE-007BFF?style=for-the-badge&logo=github&logoColor=white" alt="Developer mode"/>
+
+<img src="https://img.shields.io/badge/Code-Learn%20%26%20Build-0044CC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Code learn build"/>
 
 </div>
 
-<!-- ==================== CONTRIBUTION SNAKE ==================== -->
+<!-- ==================== NEON CONTRIBUTION MATRIX ==================== -->
 
 ---
 
-<h2 align="center">🐍 Contribution Activity</h2>
+<h2 align="center">🐍 Contribution Matrix</h2>
 
 <div align="center">
 
 <p>
-  <i>Consistency is the key to progress.</i>
+  <i>Every contribution tells a story.</i>
 </p>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2000&pause=600&color=00BFFF&center=true&vCenter=true&width=650&height=50&lines=Initializing+Contribution+Matrix...;Loading+Commit+History...;Neon+Snake+Activated." alt="Contribution animation"/>
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/abouarchedev/abouarchedev/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake" width="100%"/>
+<img width="100%" src="https://raw.githubusercontent.com/abouarchedev/abouarchedev/output/github-snake-blue.svg" alt="Neon blue contribution snake"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/CONTRIBUTION_MATRIX-ONLINE-0066FF?style=for-the-badge&logo=github&logoColor=white" alt="Contribution matrix online"/>
 
 </div>
 
